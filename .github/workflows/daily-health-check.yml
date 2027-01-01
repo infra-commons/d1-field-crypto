@@ -28,7 +28,7 @@ permissions:
 
 jobs:
   health-check:
-    uses: infra-commons/security/.github/workflows/daily-health-check-reusable.yml@3d2b5fae1d46aa4297aa99ef76f6abcdf7675539 # main @ 3d2b5fa
+    uses: infra-commons/security/.github/workflows/daily-health-check-reusable.yml@a5b4e1831cbd24085db1afa627c6532b9f773aa1 # main @ 3d2b5fa
     with:
       dependabot_only: true
       dry_run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
